@@ -1,21 +1,18 @@
-# ⚠️ Profile Moved
+# Notice of Account Migration
 
-> [!IMPORTANT]
-> **This account is no longer active.**  
-> My new GitHub profile and active repositories have moved to **[@artofcodeph](https://github.com/artofcodeph)**.
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/artofcodeph">
-    <img src="https://img.shields.io/badge/New_GitHub_Profile-@artofcodeph-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="New GitHub Profile: @artofcodeph" />
-  </a>
-</div>
-
-<br/>
+> **Note:** This account (`arthur-abogadil`) is archived and no longer actively maintained. 
+> 
+> All active development, open-source projects, and contributions have moved to:
+> 👉 **[github.com/artofcodeph](https://github.com/artofcodeph)**
 
 ---
 
-### 🔗 Quick Links
-- 🚀 **Active GitHub Profile:** [github.com/artofcodeph](https://github.com/artofcodeph)
-- 📌 Please update any bookmarks, stars, or references to point to the new profile.
+### 🌐 Official Portfolio & Updated Info
+
+For my official portfolio, recent projects, and up-to-date background, please visit:
+
+🔗 **[arthurabogadil.com](https://arthurabogadil.com/)**
+
+---
+
+*Thank you for visiting! Please follow and connect via [@artofcodeph](https://github.com/artofcodeph).*
