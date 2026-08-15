@@ -1,6 +1,3 @@
-Here is the **Modern & Eye-Catching** version with your official portfolio website link included:
-
-```markdown
 # ⚠️ Profile Moved
 
 > [!IMPORTANT]
@@ -33,4 +30,3 @@ For my official portfolio, latest projects, resume, and up-to-date background, p
 - 🚀 **Active GitHub Profile:** [github.com/artofcodeph](https://github.com/artofcodeph)
 - 🌐 **Official Website / Portfolio:** [arthurabogadil.com](https://arthurabogadil.com/)
 - 📌 Please update any bookmarks, stars, or references to point to the new profile.
-```
